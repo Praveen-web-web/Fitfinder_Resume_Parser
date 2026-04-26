@@ -1,0 +1,11 @@
+fastapi
+uvicorn
+sqlalchemy
+pymysql
+pdfminer.six
+python-docx
+docx2txt
+spacy
+python-dotenv
+pdfplumber
+python-multipart
